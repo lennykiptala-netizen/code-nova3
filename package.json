@@ -1,0 +1,26 @@
+{
+  "name": "codenova-nextjs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.1.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "bcrypt": "^5.1.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongodb": "^5.13.0",
+    "mongoose": "^7.0.5",
+    "axios": "^1.4.0",
+    "node-fetch": "^3.4.1"
+  },
+  "devDependencies": {
+    "eslint": "8.49.0",
+    "eslint-config-next": "14.1.0"
+  }
+}
